@@ -6,12 +6,12 @@ A responsive Bengali study portal containing question-and-answer notes for the f
 
 ## Features
 
-- Premium responsive interface with a gradient learning dashboard and refined question cards.
+- Shared navy-charcoal soft-UI theme with electric-blue accents, neumorphic study cards, subtle borders, and responsive layouts across the dashboard and assignment guide.
 - Search questions and answers, filter by subject, and bookmark important topics.
 - Expanded Marketing (13 questions) and Management (9 questions) banks with structured, exam-oriented explanations, examples, comparison tables, and key concepts.
 - Track completed questions locally in the browser, with live overall progress.
 - Mobile-friendly reading controls, accordion navigation, and print-ready answer layouts.
-- Light/dark theme, adjustable text size, copy and print/PDF.
+- Dark-first theme with a persistent light/dark switch, adjustable text size, copy and print/PDF.
 - Bengali text-to-speech with a server-side Google Cloud Chirp 3 HD neural voice when deployed on Netlify.
 - Browser Bengali TTS fallback only when a Bengali voice is installed; the app no longer silently selects an English voice.
 - BBA terminology pronunciation normalization for common English terms inside Bengali answers.
