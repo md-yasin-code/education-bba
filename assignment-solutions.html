@@ -47,7 +47,7 @@ document.querySelectorAll('.question>button').forEach(b=>b.onclick=()=>{const a=
 document.getElementById('expand').onclick=()=>{const cards=[...document.querySelectorAll('#'+current+' .question')];const all=cards.every(c=>!c.querySelector('.answer').hidden);cards.forEach(c=>{c.querySelector('.answer').hidden=all;c.querySelector('button span').textContent=all?'＋':'−';});document.getElementById('expand').textContent=all?'সব উত্তর খুলুন':'সব উত্তর বন্ধ করুন';};
 function filter(){const q=document.getElementById('search').value.trim().toLowerCase();document.querySelectorAll('#'+current+' .question').forEach(c=>{c.style.display=(!q||c.innerText.toLowerCase().includes(q)||c.dataset.title.includes(q))?'':'none';});}
 document.getElementById('search').addEventListener('input',filter);
-document.getElementById('theme').onclick=()=>{document.documentElement.classList.toggle('dark');localStorage.setItem('assignment-theme',document.documentElement.classList.contains('dark')?'dark':'light');};
-if(localStorage.getItem('assignment-theme')==='dark')document.documentElement.classList.add('dark');
+document.getElementById('theme').onclick=()=>{document.documentElement.classList.toggle('dark');localStorage.setItem('study_theme',document.documentElement.classList.contains('dark')?'dark':'light');};
+if(localStorage.getItem('study_theme')!=='light')document.documentElement.classList.add('dark');
 document.querySelectorAll('.answer').forEach(a=>a.hidden=true);setTab('finance');
 </script></body></html>
